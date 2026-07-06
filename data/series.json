@@ -1,20 +1,20 @@
 {
   "series": {
-    "title": "THE CURRENT OF VAC",
+    "title": "The Last Meter",
     "subtitle": "Fractured Cynicism",
-    "tagline": "A cosmic horror fantasy romance",
+    "tagline": "A cosmic horror mystery thriller",
     "badge": "Novel",
-    "synopsis": "A cosmic horror fantasy romance",
+    "synopsis": "A cosmic horror mystery thriller",
     "accentColor": "#C8832A",
     "accentDim": "#7A4E18"
   },
   "books": [
     {
       "id": 1,
-      "slug": "THE CURRENT OF VAC",
-      "title": "THE CURRENT OF VAC",
-      "subtitle": "Novel",
-      "file": "books/THE CURRENT OF VAC.txt",
+      "slug": "The Last Meter",
+      "title": "The Last Meter",
+      "subtitle": "Novella",
+      "file": "books/The Last Meter.txt",
       "setting": "Present day"
     }
   ]
